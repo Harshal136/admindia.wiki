@@ -2,7 +2,7 @@ The internet has already emerged as one of the most influential media to take my
 
 We are part of the most competitive era, as there can be a number of competitors that also accessible online. Therefore, there is a strong need for a strategy to optimize your business on Google listing. Let us discuss some practical methods that can help you stand out of the competition, and being found easily to your target audiences that are searching for the products & services similar to your offerings.! You can also learn these quick hacks: [academy of digital marketing](https://www.admindia.org/)
 [Google My Business](https://www.admindia.org/wp-content/uploads/2019/09/Google-My-Business.png)
-
+<img src="https://www.admindia.org/wp-content/uploads/2019/09/Google-My-Business.png" alt="Trulli">
 
 •    ## Let the prospects know about your business thoroughly:
 
