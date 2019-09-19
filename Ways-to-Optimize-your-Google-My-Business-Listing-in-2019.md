@@ -1,8 +1,7 @@
 The internet has already emerged as one of the most influential media to take my business online. Even if you own a local business offering products & services in a specified territory, it can be beneficial to take up Google listing as an effective tool to reach out to the target audience. The user-friendly Google my business app is designed to target internet users and encourage them to work with you to get their problems resolved.
 
 We are part of the most competitive era, as there can be a number of competitors that also accessible online. Therefore, there is a strong need for a strategy to optimize your business on Google listing. Let us discuss some practical methods that can help you stand out of the competition, and being found easily to your target audiences that are searching for the products & services similar to your offerings.! You can also learn these quick hacks: [academy of digital marketing](https://www.admindia.org/)
-[Google My Business](https://www.admindia.org/wp-content/uploads/2019/09/Google-My-Business.png)
-<img src="https://www.admindia.org/wp-content/uploads/2019/09/Google-My-Business.png" alt="Trulli">
+<img src="https://www.admindia.org/wp-content/uploads/2019/09/Google-My-Business.png" alt="Google My Business">
 
 •    ## Let the prospects know about your business thoroughly:
 
