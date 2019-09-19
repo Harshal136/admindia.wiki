@@ -7,7 +7,7 @@ We are part of the most competitive era, as there can be a number of competitors
 
 To emerge as a Google local business, you need to possess an impressive business profile in the Google listing. There is no Rocket Science involved in this. The first and foremost step to introduce your business to the prospects, you need to put complete information about your business in your profile. By uploading Thoreau information about your business, you can take my business online in a practical sense. 
 
-People can get to know about your company, your specialties, the production services you offer, how they are better than others, and why people should choose to work with you to resolve their own practical issues. Google my business app brings an opportunity to portray your business as a problem-solver. 
+People can get to know about your company, your specialties, the production services you offer, how they are better than others, and why people should choose to work with you to resolve their own practical issues. [Google my business app](https://play.google.com/store/apps/details?id=com.google.android.apps.vega&hl=en_IN) brings an opportunity to portray your business as a problem-solver. 
 
 •   ##  Communicate your brand effectively by adding relevant photos and videos:
 
